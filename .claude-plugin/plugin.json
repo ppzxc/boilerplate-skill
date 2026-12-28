@@ -1,0 +1,5 @@
+{
+  "name": "java-spring-harness",
+  "description": "Apply and verify a portable Java 25 / Spring Boot 4 static and dynamic analysis harness on an existing Gradle project.",
+  "version": "0.1.0"
+}
